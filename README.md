@@ -61,6 +61,7 @@
 | [1002-find-common-characters](https://github.com/vineet1cg/leetcode-solving/tree/main/1002-find-common-characters/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/vineet1cg/leetcode-solving/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vineet1cg/leetcode-solving/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1544-make-the-string-great](https://github.com/vineet1cg/leetcode-solving/tree/main/1544-make-the-string-great/) | Easy |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/vineet1cg/leetcode-solving/tree/main/1624-largest-substring-between-two-equal-characters/) | Easy |
 | [1816-truncate-sentence](https://github.com/vineet1cg/leetcode-solving/tree/main/1816-truncate-sentence/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/vineet1cg/leetcode-solving/tree/main/2000-reverse-prefix-of-word/) | Easy |
@@ -78,6 +79,7 @@
 | [1019-next-greater-node-in-linked-list](https://github.com/vineet1cg/leetcode-solving/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/vineet1cg/leetcode-solving/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vineet1cg/leetcode-solving/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1544-make-the-string-great](https://github.com/vineet1cg/leetcode-solving/tree/main/1544-make-the-string-great/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/vineet1cg/leetcode-solving/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2487-remove-nodes-from-linked-list](https://github.com/vineet1cg/leetcode-solving/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 ## Linked List
